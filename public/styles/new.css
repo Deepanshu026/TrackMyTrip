@@ -1,0 +1,127 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Roboto', sans-serif;
+  background-color: #1e1e2f;
+  color: #ffffff;
+}
+
+input[type="radio"] {
+  display: none;
+}
+
+input[type="radio"]:checked + label span {
+  transform: scale(1.3);
+  border-width: 3px;
+}
+
+input[type="radio"]:checked + label span.red {
+  border: 3px solid #ff4d4d;
+}
+
+input[type="radio"]:checked + label span.orange {
+  border: 3px solid #ff944d;
+}
+
+input[type="radio"]:checked + label span.yellow {
+  border: 3px solid #ffd11a;
+}
+
+input[type="radio"]:checked + label span.olive {
+  border: 3px solid #99cc33;
+}
+
+input[type="radio"]:checked + label span.green {
+  border: 3px solid #33cc66;
+}
+
+input[type="radio"]:checked + label span.teal {
+  border: 3px solid #33cccc;
+}
+
+input[type="radio"]:checked + label span.blue {
+  border: 3px solid #3399ff;
+}
+
+input[type="radio"]:checked + label span.violet {
+  border: 3px solid #9966cc;
+}
+
+input[type="radio"]:checked + label span.purple {
+  border: 3px solid #cc66cc;
+}
+
+input[type="radio"]:checked + label span.pink {
+  border: 3px solid #ff66b2;
+}
+
+label {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  margin: 0 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+}
+
+label:hover span {
+  transform: scale(1.2);
+}
+
+label span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  transition: transform 0.2s ease-in-out, border 0.2s ease-in-out;
+}
+
+label span.red {
+  background-color: #db2828;
+}
+
+label span.orange {
+  background-color: #f2711c;
+}
+
+label span.yellow {
+  background-color: #fbbd08;
+}
+
+label span.olive {
+  background-color: #b5cc18;
+}
+
+label span.green {
+  background-color: #21ba45;
+}
+
+label span.teal {
+  background-color: #00b5ad;
+}
+
+label span.blue {
+  background-color: #2185d0;
+}
+
+label span.violet {
+  background-color: #6435c9;
+}
+
+label span.purple {
+  background-color: #a333c8;
+}
+
+label span.pink {
+  background-color: #e03997;
+}
